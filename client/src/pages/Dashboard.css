@@ -1,0 +1,97 @@
+.dashboard {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 24px;
+}
+
+.dashboard-header {
+	margin-bottom: 32px;
+}
+
+.dashboard-header h1 {
+	font-size: 1.8rem;
+	color: #1a1a2e;
+	margin-bottom: 4px;
+}
+
+.dashboard-header p {
+	color: #666;
+	margin-bottom: 16px;
+}
+
+/* Progress bar */
+.overall-progress {
+	margin-top: 8px;
+}
+
+.progress-bar-container {
+	background: #e9ecef;
+	border-radius: 8px;
+	height: 16px;
+	overflow: hidden;
+	margin-bottom: 6px;
+}
+
+.progress-bar-container.small {
+	height: 10px;
+}
+
+.progress-bar-fill {
+	background: #4361ee;
+	height: 100%;
+	border-radius: 8px;
+	transition: width 0.3s ease;
+}
+
+.progress-text {
+	font-size: 0.9rem;
+	color: #555;
+}
+
+.progress-text.small {
+	font-size: 0.8rem;
+}
+
+/* Topics grid */
+.topics-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 16px;
+}
+
+.topic-card {
+	background: white;
+	border: 1px solid #e9ecef;
+	border-radius: 8px;
+	padding: 20px;
+	text-decoration: none;
+	color: inherit;
+	transition: box-shadow 0.2s;
+}
+
+.topic-card:hover {
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.topic-card h3 {
+	font-size: 1.1rem;
+	color: #1a1a2e;
+	margin-bottom: 6px;
+}
+
+.topic-desc {
+	font-size: 0.85rem;
+	color: #888;
+	margin-bottom: 12px;
+}
+
+.topic-progress {
+	margin-top: auto;
+}
+
+.loading {
+	text-align: center;
+	padding: 40px;
+	font-size: 1.1rem;
+	color: #666;
+}

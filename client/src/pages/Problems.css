@@ -1,0 +1,145 @@
+.problems-page {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 24px;
+}
+
+.problems-header {
+	margin-bottom: 24px;
+}
+
+.back-link {
+	text-decoration: none;
+	color: #4361ee;
+	font-size: 0.9rem;
+	display: inline-block;
+	margin-bottom: 8px;
+}
+
+.back-link:hover {
+	text-decoration: underline;
+}
+
+.problems-header h1 {
+	font-size: 1.6rem;
+	color: #1a1a2e;
+	margin-bottom: 4px;
+}
+
+.problems-count {
+	color: #666;
+	font-size: 0.9rem;
+}
+
+/* Problem rows */
+.problems-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.problem-row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: white;
+	border: 1px solid #e9ecef;
+	border-radius: 8px;
+	padding: 14px 16px;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.problem-row.completed {
+	background: #f0fdf4;
+	border-color: #bbf7d0;
+}
+
+.problem-left {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex: 1;
+}
+
+.problem-checkbox {
+	width: 18px;
+	height: 18px;
+	cursor: pointer;
+	accent-color: #4361ee;
+}
+
+.problem-index {
+	color: #999;
+	font-size: 0.9rem;
+	min-width: 24px;
+}
+
+.problem-title {
+	font-weight: 500;
+	color: #333;
+}
+
+.problem-row.completed .problem-title {
+	text-decoration: line-through;
+	color: #888;
+}
+
+/* Difficulty badges */
+.difficulty-badge {
+	font-size: 0.75rem;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.difficulty-badge.easy {
+	background: #d1fae5;
+	color: #065f46;
+}
+
+.difficulty-badge.medium {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.difficulty-badge.hard {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+/* Links */
+.problem-links {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.link-btn {
+	font-size: 0.8rem;
+	padding: 4px 10px;
+	border-radius: 6px;
+	text-decoration: none;
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+.link-btn.youtube {
+	background: #fee2e2;
+	color: #dc2626;
+}
+
+.link-btn.leetcode {
+	background: #fef3c7;
+	color: #d97706;
+}
+
+.link-btn.article {
+	background: #dbeafe;
+	color: #2563eb;
+}
+
+.link-btn:hover {
+	opacity: 0.8;
+}
